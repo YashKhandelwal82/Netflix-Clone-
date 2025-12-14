@@ -38,6 +38,8 @@ Netflix-Clone-/
 
 ## 📸 Screenshots
 _(Add screenshots of your project here for better presentation)_
+<img width="1919" height="908" alt="Screenshot 2025-12-14 161835" src="https://github.com/user-attachments/assets/7f128ead-0b73-4777-a4ff-84cbd6146b4d" />
+
 
 ---
 
